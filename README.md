@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Christina 👋
 
-<!--
-**cdames-ai/cdames-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science student graduating December 2026
 
-Here are some ideas to get you started:
+💡 I'm building AI solutions for healthcare through hands-on machine learning projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Current Focus
+
+- Python
+- SQL
+- Machine Learning
+- Healthcare AI
+- Clinical Data Science
+
+## 🚀 Current Project
+
+🩺 Diabetes Prediction using Machine Learning
+
+## 🎯 2026 Goals
+
+- Build 6 end-to-end healthcare AI projects
+- Contribute to open-source healthcare AI tools
+- Land my first Healthcare AI or Clinical Data Science role
+- Learn clinical machine learning and AI model deployment
+
+## 🛠️ Technologies
+
+- Python
+- SQL
+- pandas
+- NumPy
+- scikit-learn
+- Git & GitHub
+- Jupyter Notebook
+
+> "Using data and AI to improve patient outcomes."
